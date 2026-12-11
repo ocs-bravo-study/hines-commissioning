@@ -65,9 +65,9 @@
   .cover { min-height: calc(100vh - 28px); min-height: calc(100svh - 28px); display: flex; flex-direction: column; justify-content: center; padding-top: 58px; padding-bottom: 52px; }
   /* Second lieutenant's bar, gold foil with a bevel and a passing glint */
   .bar-wrap { margin: 0 auto 30px; filter: drop-shadow(0 3px 4px rgba(0, 0, 0, .75)); }
-  .bar { width: 148px; aspect-ratio: 2.75; margin: 0 auto; border-radius: 5px;
+  .bar { width: 50px; aspect-ratio: 1 / 2.75; margin: 0 auto; border-radius: 5px;
     background: linear-gradient(105deg, transparent 40%, rgba(255, 248, 222, .75) 50%, transparent 60%) -160% 0 / 55% 100% no-repeat,
-                linear-gradient(180deg, rgba(255, 250, 230, .35), transparent 38%, transparent 62%, rgba(60, 40, 5, .35)),
+                linear-gradient(90deg, rgba(255, 250, 230, .35), transparent 38%, transparent 62%, rgba(60, 40, 5, .35)),
                 var(--foil) 30% 0 / 240% 100%;
     box-shadow: inset 0 0 0 1.5px rgba(120, 90, 30, .9), inset 0 0 0 4px rgba(255, 240, 200, .28), inset 0 0 0 5px rgba(110, 80, 25, .5);
     animation: glint 8s ease-in-out 2.4s infinite; }
@@ -80,6 +80,7 @@
   .when { font-size: 23px; line-height: 1.45; color: var(--soft); margin: 0; text-wrap: balance; }
   .when .nw { white-space: nowrap; }
   .where { margin: 22px 0 0; }
+  .where .post { margin-top: 4px; font-weight: 500; color: var(--soft); }
   .where .venue { display: block; font: 600 14px/1.6 var(--caps); letter-spacing: .2em; margin: 0 -.2em 0 0; color: var(--ink); }
 
   /* Personal note */
@@ -132,7 +133,7 @@
     <p class="names i5"><span class="from">SFC Satorri T. Hines</span><span class="to">to</span><span class="rank foil">2LT Satorri T. Hines</span></p>
     <div class="orn i4" aria-hidden="true"><i></i></div>
     <p class="when italic i6">Friday<br>the eighteenth of December<br>two thousand twenty-six<br>at half past eleven <span class="nw">in the morning</span></p>
-    <p class="where i7"><span class="venue">Building 4</span></p>
+    <p class="where i7"><span class="venue">Building 4</span><span class="venue post">Fort Benning, Georgia</span></p>
   </header>
 
   <section class="card note pending" id="note">
